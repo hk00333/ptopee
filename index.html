@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>P2P in 1 Second</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #020024, #090979, #00d4ff);
+      color: #ffffff;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 48px;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 30px;
+      color: #ffffff;
+      text-shadow: 2px 2px 4px #000000;
+    }
+    .section {
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .section h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #00ffff;
+    }
+    .logos img {
+      width: 80px;
+      margin: 10px;
+      vertical-align: middle;
+    }
+    .methods, .fees {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .pill {
+      background: #ffffff22;
+      padding: 10px 15px;
+      border-radius: 20px;
+      font-size: 16px;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 18px;
+    }
+    .button {
+      margin: 10px;
+      padding: 12px 24px;
+      background-color: #00ff99;
+      color: black;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .button:hover {
+      background-color: #00cc77;
+    }
+    .popup {
+      display: none;
+      position: fixed;
+      top: 30%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #fff;
+      color: black;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px #000;
+      z-index: 1000;
+    }
+    .popup-close {
+      margin-top: 15px;
+      padding: 5px 15px;
+      background: red;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>P2P IN 1 SECOND</h1>
+
+  <div class="section">
+    <h2>📢 P2P Crypto Buying Selling 🔄</h2>
+    <p>Available in major exchanges 🔰</p>
+    <div class="logos">
+      <img src="https://cryptologos.cc/logos/binance-coin-bnb-logo.png" alt="Binance" />
+      <img src="https://cryptologos.cc/logos/okb-okb-logo.png" alt="OKX" />
+      <img src="https://cryptologos.cc/logos/mexc-mexc-logo.png" alt="MEXC" />
+      <img src="https://cryptologos.cc/logos/bybit-bybit-logo.png" alt="Bybit" />
+      <img src="https://cryptologos.cc/logos/bitget-token-bgb-logo.png" alt="Bitget" />
+      <img src="https://cryptologos.cc/logos/kucoin-shares-kcs-logo.png" alt="Kucoin" />
+      <img src="https://cryptologos.cc/logos/gatechain-token-gt-logo.png" alt="Gate" />
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>🇵🇰 Payment Methods ⬇️</h2>
+    <div class="methods">
+      <div class="pill">💰 Easypaisa</div>
+      <div class="pill">💳 JazzCash</div>
+      <div class="pill">🏦 Bank Transfer</div>
+      <div class="pill">📱 Upaisa</div>
+      <div class="pill">💼 Sadapay</div>
+      <div class="pill">🟧 Nayapay</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>➡️ Crypto Fee Available 📥</h2>
+    <div class="fees">
+      <div class="pill">💎 TON</div>
+      <div class="pill">🪙 BNB (BEP-20)</div>
+      <div class="pill">🔻 TRX (TRC-20)</div>
+      <div class="pill">💵 USDT (TRC-20 / BEP-20 / ERC-20)</div>
+      <div class="pill">🔷 ETH</div>
+      <div class="pill">🔴 SOL</div>
+      <div class="pill">➕ Many More...</div>
+    </div>
+  </div>
+
+  <div class="section footer">
+    <p>🤝 Fast • Trusted • Smooth Deals</p>
+    <p>⏰ 24 Hour Service</p>
+    <button class="button" onclick="showPopup('email')">📧 Email</button>
+    <button class="button" onclick="showPopup('whatsapp')">📞 WhatsApp</button>
+  </div>
+
+  <!-- Popups -->
+  <div id="email" class="popup">
+    📧 Email: hariskhaan003@gmail.com
+    <br/>
+    <button class="popup-close" onclick="hidePopup('email')">Close</button>
+  </div>
+  <div id="whatsapp" class="popup">
+    📞 WhatsApp: 0327-9160249
+    <br/>
+    <button class="popup-close" onclick="hidePopup('whatsapp')">Close</button>
+  </div>
+
+  <script>
+    function showPopup(id) {
+      document.getElementById(id).style.display = 'block';
+    }
+    function hidePopup(id) {
+      document.getElementById(id).style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>
